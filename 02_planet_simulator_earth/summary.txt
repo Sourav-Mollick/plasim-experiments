@@ -1,0 +1,94 @@
+PLASIM Analysis Summary
+Generated: 2026-06-19 05:15
+Source: /home/mollick/PLASIM/plasim/run
+
+[129] Surface Geopotential
+  Records : 1
+  Min     : 0.0000 m2/s2
+  Max     : 47697.5510 m2/s2
+  Mean    : 3501.6230 m2/s2
+
+[169] Surface Temperature
+  Records : 14
+  Min     : 270.6860 K
+  Max     : 306.4750 K
+  Mean    : 285.6482 K
+
+[172] Land/Sea Mask
+  Records : 1
+  Min     : 0.0000 -
+  Max     : 1.0000 -
+  Mean    : 0.3287 -
+
+[173] Surface Roughness
+  Records : 1
+  Min     : 0.0050 m
+  Max     : 46.8217 m
+  Mean    : 1.1739 m
+
+[174] Surface Albedo
+  Records : 14
+  Min     : 0.0700 fraction
+  Max     : 0.7450 fraction
+  Mean    : 0.2732 fraction
+
+[199] Vegetation/Surface field
+  Records : 14
+  Min     : 0.0000 -
+  Max     : 0.9586 -
+  Mean    : 0.2212 -
+
+[200] Surface field
+  Records : 14
+  Min     : 0.0000 -
+  Max     : 9.2800 -
+  Mean    : 1.3402 -
+
+[210] Sea Ice Cover
+  Records : 14
+  Min     : -39.8700 fraction
+  Max     : 106.3800 fraction
+  Mean    : 23.9646 fraction
+
+[212] Forest Cover
+  Records : 1
+  Min     : 0.0000 fraction
+  Max     : 0.9481 fraction
+  Mean    : 0.2094 fraction
+
+[229] Glacier Mask
+  Records : 1
+  Min     : 0.0010 -
+  Max     : 1.4756 -
+  Mean    : 0.4125 -
+
+[232] Soil Moisture
+  Records : 1
+  Min     : 0.0000 m
+  Max     : 1.0000 m
+  Mean    : 0.1546 m
+
+[1730] Code 1730
+  Records : 1
+  Min     : 0.0001 -
+  Max     : 46.8216 -
+  Mean    : 1.0808 -
+
+[1731] Code 1731
+  Records : 1
+  Min     : 0.0002 -
+  Max     : 1.9921 -
+  Mean    : 0.1298 -
+
+[1740] Code 1740
+  Records : 1
+  Min     : 0.0700 -
+  Max     : 0.7450 -
+  Mean    : 0.2800 -
+
+[1741] Code 1741
+  Records : 1
+  Min     : -9000000000000000086637831186808832.0000 -
+  Max     : 0.3291 -
+  Mean    : -2109375000000000020305741684408320.0000 -
+
