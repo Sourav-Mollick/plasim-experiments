@@ -15,3 +15,12 @@ Dependencies: Python 3, NumPy, Matplotlib
 
 ## Author
 Sourav Mollick — MS Environmental Science, Khulna University
+
+## Analysis Script
+The master copy of the universal SRA reader lives at `/analysis.py` (root).
+Each experiment folder contains a synced copy for standalone reproducibility.
+Dated snapshots are kept in `/backups/` before any significant script changes.
+
+**Known fix applied:** Latitude array runs North→South (`87.5` to `-87.5`) 
+to match PLASIM's native grid storage order — required for correct map 
+orientation.
