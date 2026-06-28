@@ -1,0 +1,8 @@
+PLASIM 720 ppm CO2 — 30-Year Simulation Summary
+==================================================
+
+Global mean 2m temperature: 5.765 C
+Year 1 mean:  5.989 C
+Year 30 mean: 5.775 C
+Global mean precipitation: 2.316 mm/day
+Global mean sea level pressure: 1011.085 hPa

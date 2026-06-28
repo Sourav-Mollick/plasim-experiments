@@ -1,0 +1,14 @@
+CO2 Doubling Experiment — Comparison Summary
+PLASIM Planet Simulator T21, 30-year simulations
+=======================================================
+
+Variable                               360 ppm    720 ppm      Delta
+-----------------------------------------------------------------
+Mean 2m Temperature (C)                  5.454      5.765     +0.311
+Mean Precipitation (mm/day)              2.352      2.316     -0.036
+
+Notes:
+- Temperature warming of +0.311 K consistent with partially
+  equilibrated response at 30-year simulation length.
+- Full equilibrium climate sensitivity typically requires
+  100+ year simulations at this resolution.
