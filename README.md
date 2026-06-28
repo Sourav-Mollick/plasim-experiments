@@ -24,3 +24,9 @@ Dated snapshots are kept in `/backups/` before any significant script changes.
 **Known fix applied:** Latitude array runs North→South (`87.5` to `-87.5`) 
 to match PLASIM's native grid storage order — required for correct map 
 orientation.
+
+## Raw Data Archive
+Large raw model output files (MOST.001, ice_output, ocean_output) are
+archived on external storage, not tracked in this repository due to size.
+Processed NetCDF outputs (burn7-extracted) are kept in each experiment's
+`netcdf_output/` folder and are tracked in the repo.
