@@ -14,7 +14,7 @@ Platform: WSL2 Ubuntu on Windows 11
 Dependencies: Python 3, NumPy, Matplotlib
 
 ## Author
-Sourav Mollick — MS Environmental Science, Khulna University
+Sourav Mollick — BSc Environmental Science and Geography, Islamic University
 
 ## Analysis Script
 The master copy of the universal SRA reader lives at `/analysis.py` (root).
